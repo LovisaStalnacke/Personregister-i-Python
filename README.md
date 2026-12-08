@@ -22,7 +22,7 @@ Ett konsolbaserat Python-program för att hantera, söka och analysera ett perso
    ```
 2. Kör programmet i terminalen:
    ```bash
-   Slutprojekt_delA.py
+   PersonregisterPython.py
    ```
 
 ## Testning
